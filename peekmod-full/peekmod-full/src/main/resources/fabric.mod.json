@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "peekmod",
+  "version": "1.0.0",
+  "name": "PeekMod",
+  "description": "/p <player> - open and edit another online player's inventory",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.peek.PeekMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
